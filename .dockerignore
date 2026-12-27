@@ -8,6 +8,15 @@ out
 .env.local
 .env.*.local
 
+# Workers credentials, simulated storage, build output and distribution files
+.dev.vars*
+.cloudflare
+.wrangler
+.vinext
+dist
+CF_Workers_PATCH/*.patch
+CF_Workers_PATCH/*.zip
+
 # VCS and editor
 .git
 .gitignore

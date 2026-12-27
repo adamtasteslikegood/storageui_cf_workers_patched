@@ -1,6 +1,14 @@
 ![storage ui cover](public/readme/github-banner.png)
 
-# Storage UI
+# Storage UI for Cloudflare Workers
+
+**[Workers setup and changes](CF_Workers_PATCH/README.md)** · [Download the source ZIP](https://github.com/adamtasteslikegood/storageui_cf_workers_patched/raw/refs/heads/main/CF_Workers_PATCH/storageui-workers.zip) · [View the patch](https://github.com/adamtasteslikegood/storageui_cf_workers_patched/blob/main/CF_Workers_PATCH/storageui-workers.patch)
+
+This repository contains [Storage UI](https://github.com/hahahumble/storageui/tree/bc9ceef8a37f2959a2c35928a36aa78fb8ce898d) with a Cloudflare Workers build. Browse and edit files in a private R2 bucket using the **Documents** connection. The Worker handles file transfers through a native binding and streams thumbnails through Cloudflare Images.
+
+**Already cloned this repository?** The patch is applied. [Run the local preview](CF_Workers_PATCH/README.md#run-locally) with simulated storage, without a Cloudflare account, S3 keys or Docker. The [patch guide](CF_Workers_PATCH/README.md#what-changed) maps each change to its source files.
+
+## Upstream Storage UI
 
 <p align="start">
   <a href="https://storageui.dev">Website</a> ·
@@ -24,7 +32,9 @@ Open-source file browser for S3, R2, and other storage backends. Browse, preview
 - Per-bucket read-only mode for environment-configured connections
 - Responsive layout and dark mode
 
-## Quick Start
+## Upstream quick start
+
+The Docker image and Vercel button below use the original upstream project. For the Workers build, follow the [Workers guide](CF_Workers_PATCH/README.md).
 
 ### Docker
 
