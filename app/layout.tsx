@@ -145,7 +145,7 @@ export default async function RootLayout({
             </ActiveThemeProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
-        <Analytics />
+        {process.env.VERCEL === "1" && <Analytics />}
         <div id="portal" className="fixed top-0 left-0 z-40" />
       </body>
     </html>
